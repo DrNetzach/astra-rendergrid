@@ -118,6 +118,6 @@ A real end-to-end CPU smoke test ran on Linux with Blender 4.3.2: rendered three
 
 ## License
 
-[MIT + NO CLAUDE (MITNC-1.0)](LICENSE), SPDX identifier `LicenseRef-MITNC-1.0`. This is a custom **source-available** license with specific exclusions, not standard MIT or an OSI-approved open-source license. “NC” here does not mean NonCommercial. The LICENSE file governs the exact permissions, excluded parties, and redistribution conditions.
+[MIT + No Capture (MITNC-1.1)](LICENSE), SPDX identifier `LicenseRef-MITNC-1.1`. This is a custom **source-available** license with specific exclusions, not standard MIT or an OSI-approved open-source license. “NC” here means No Capture, not NonCommercial. Earlier copies released under MITNC-1.0 retain their original licenses. The LICENSE file governs the exact permissions, excluded parties, and redistribution conditions.
 
 Blender, Cycles, FFmpeg, NVIDIA drivers, OptiX and their trademarks belong to their respective rights holders. Astra RenderGrid does not distribute those components or implement NVIDIA’s ray-tracing hardware.

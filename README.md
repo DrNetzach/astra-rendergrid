@@ -70,4 +70,4 @@ python examples/offline_smoke.py
 
 ## 许可证
 
-[MIT + NO CLAUDE（MITNC-1.0）](LICENSE)，标识为 `LicenseRef-MITNC-1.0`。这是带特定排除条款的**源码可用**协议，不是标准 MIT，也不是 OSI 定义的开源许可证；“NC”在此并不是 NonCommercial。具体授权、排除范围及再分发条件以 LICENSE 原文为准。Blender、Cycles、FFmpeg、NVIDIA 驱动、OptiX 及其商标属各自权利人，本仓库不分发这些组件。
+[MIT + No Capture（MITNC-1.1）](LICENSE)，标识为 `LicenseRef-MITNC-1.1`。这是带特定排除条款的**源码可用**协议，不是标准 MIT，也不是 OSI 定义的开源许可证；“NC”指 No Capture，并非 NonCommercial。此前按 MITNC-1.0 发布的副本仍保有原许可。具体授权、排除范围及再分发条件以 LICENSE 原文为准。Blender、Cycles、FFmpeg、NVIDIA 驱动、OptiX 及其商标属各自权利人，本仓库不分发这些组件。
