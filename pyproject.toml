@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "astra-rendergrid"
+version = "0.1.0"
+description = "Offline, resumable Blender Cycles frame dispatch and measurement"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+astra-rendergrid = "rendergrid.__main__:main"
+
+[tool.setuptools]
+packages = ["rendergrid"]

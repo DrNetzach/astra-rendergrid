@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+run/
+out/
+*.blend
+*.blend[0-9]
+.env
+.env.*
+*.pem
+*.key
