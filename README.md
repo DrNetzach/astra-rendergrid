@@ -1,5 +1,7 @@
 # Astra RenderGrid
 
+**简体中文** | [English](README.en.md)
+
 **让已有的 Blender 场景在一台或多台机器上按帧渲染，断了能接，合片前逐帧核对。** 它解决的是调度问题：两进程究竟能不能更快？中断后哪些帧已经可用？两台机器交回来的到底是不是同一份场景、同一组参数？它不生成场景，不是新的光追引擎，也不会自动租卡。
 
 **Blender Cycles frame dispatch for independent workstations.** The CLI handles device selection, benchmarking, offline sharding, resume, integrity checks and silent H.264 assembly. No cloud account, Python dependencies or NVIDIA SDK distribution.
